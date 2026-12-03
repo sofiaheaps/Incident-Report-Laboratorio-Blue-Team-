@@ -214,4 +214,3 @@ Get-ScheduledTask | Where-Object { $_.State -ne 'Disabled' }
 | EV-02 | `evidence/EV-02_wazuh-alerta-100102.png` | Regla 100102 disparando (nivel 6, T1547.001) |
 | EV-03 | `evidence/EV-03_wazuh-alerta-63103-security.png` | Alerta 63103, nivel 5, evento 1102 |
 | EV-04 | `evidence/EV-04_wazuh-alerta-63104-sysmon.png` | Alerta 63104, nivel 5, evento 104 |
-| EV-05 (opcional) | `evidence/EV-05_wazuh-archives-sysmon1-wevtutil.png` | Evento Sysmon ID 1 de `wevtutil.exe`, solo si existe en `wazuh-archives-*` |

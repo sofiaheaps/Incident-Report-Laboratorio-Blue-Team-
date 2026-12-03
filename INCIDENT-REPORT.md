@@ -128,7 +128,7 @@ Para G2 sirve de contraste otra alerta del laboratorio: la regla 92213 (nivel 15
 ## 🔒 4. Contención
  
 > [!IMPORTANT]
-> En el laboratorio no se ejecutó una contención real sobre sistemas de producción. Estos pasos son el procedimiento recomendado. `[Confirma si ejecutaste la limpieza del valor Run y ajusta esta sección.]`
+> En el laboratorio se ejecutó la limpieza del valor Run (paso 1 de la erradicación). El resto de pasos de contención, erradicación y recuperación son el procedimiento recomendado: no hubo contención real sobre sistemas de producción.
  
 1. **Aislar el host:** desconectar el adaptador de red de la VM (equivalente a aislamiento por EDR).
 2. **Preservar evidencia antes de tocar nada:** exportar los logs que sobreviven (`wevtutil epl`), conservar los índices de Wazuh (`wazuh-archives-*` incluido) y capturar pantallas en `evidence/`.
@@ -144,7 +144,7 @@ Para G2 sirve de contraste otra alerta del laboratorio: la regla 92213 (nivel 15
 1. Reconectar el host tras validar que no quedan artefactos.
 2. Comprobar que el agente de Wazuh y Sysmon vuelven a registrar eventos después del borrado.
 3. **Validación de detección.** Se repitió la escritura de la Run key por PowerShell con un valor nuevo y la regla 100102 se disparó (nivel 6, T1547.001, 22/11 18:57:29). En el laboratorio esta validación se hizo el 22/11, antes del borrado de logs, y aquí se presenta como acción de mejora derivada del análisis.
-4. Monitorización reforzada del host durante `[COMPLETAR: periodo]`.
+4. Recomendado: mantener monitorización reforzada del host durante un periodo tras el incidente. No se aplicó en el laboratorio.
 > 🖼️ Evidencia: <img src="evidence/EV-02_wazuh-alerta-100102.png">
  
 ## 🎓 7. Lecciones aprendidas

@@ -58,7 +58,7 @@ El incidente se detecta a partir de dos alertas sobre `WIN10-LAB`:
 
 Wazuh las etiqueta con la técnica padre T1070 (Defense Evasion), no con la subtécnica T1070.001.
 
-> 🖼️ Evidencia: `evidence/EV-03_wazuh-alerta-63103-security.png` y `evidence/EV-04_wazuh-alerta-63104-sysmon.png`
+> 🖼️ Evidencia: <img src="evidence/EV-03_wazuh-alerta-63103-security.png">  <img src="evidence/EV-04_wazuh-alerta-63104-sysmon.png">
 
 ### 🕵️ 3.2 Análisis
 
@@ -71,7 +71,7 @@ Wazuh las etiqueta con la técnica padre T1070 (Defense Evasion), no con la subt
 4. **Comprobación de alertas.** En `wazuh-alerts-*` no hay ninguna alerta para ese evento. Solo coincidió la regla base 92300, de nivel 0, invisible en el dashboard.
 5. **Alcance.** `WIN10-LAB` es el único endpoint monitorizado del laboratorio, por lo que no hay otros hosts que revisar.
 
-> 🖼️ Evidencia: `evidence/EV-01_wazuh-archives-sysmon13-runkey.png`
+> 🖼️ Evidencia: <img src="evidence/EV-01_wazuh-archives-sysmon13-runkey.png">
 
 ### 🕒 3.3 Cronología reconstruida
 
@@ -145,7 +145,7 @@ Para G2 sirve de contraste otra alerta del laboratorio: la regla 92213 (nivel 15
 2. Comprobar que el agente de Wazuh y Sysmon vuelven a registrar eventos después del borrado.
 3. **Validación de detección.** Se repitió la escritura de la Run key por PowerShell con un valor nuevo y la regla 100102 se disparó (nivel 6, T1547.001, 22/11 18:57:29). En el laboratorio esta validación se hizo el 22/11, antes del borrado de logs, y aquí se presenta como acción de mejora derivada del análisis.
 4. Monitorización reforzada del host durante `[COMPLETAR: periodo]`.
-> 🖼️ Evidencia: `evidence/EV-02_wazuh-alerta-100102.png`
+> 🖼️ Evidencia: <img src="evidence/EV-02_wazuh-alerta-100102.png">
  
 ## 🎓 7. Lecciones aprendidas
  

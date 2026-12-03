@@ -67,7 +67,7 @@ Wazuh las etiqueta con la técnica padre T1070 (Defense Evasion), no con la subt
    ```
    agent.name:"WIN10-LAB" and data.win.system.eventID:13 and data.win.eventdata.targetObject:*CurrentVersion\\Run*
    ```
-3. **Hallazgo.** El 22/11 a las 18:35:28 hay un evento Sysmon ID 13 en el que `powershell.exe` escribe un valor en la clave Run apuntando a `C:\Path\[Test.exe]`, con `ruleName: T1060,RunKey`.
+3. **Hallazgo.** El 22/11 a las 18:35:28 hay un evento Sysmon ID 13 en el que `powershell.exe` escribe un valor en la clave Run apuntando a `C:\Path\Test3.exe`, con `ruleName: T1060,RunKey`.
 4. **Comprobación de alertas.** En `wazuh-alerts-*` no hay ninguna alerta para ese evento. Solo coincidió la regla base 92300, de nivel 0, invisible en el dashboard.
 5. **Alcance.** `WIN10-LAB` es el único endpoint monitorizado del laboratorio, por lo que no hay otros hosts que revisar.
 

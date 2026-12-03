@@ -69,7 +69,3 @@ Capturas de Wazuh en [`evidence/`](evidence/):
  
 Un solo host, comandos lanzados a mano y un ejecutable inexistente. Las dos pruebas se ejecutaron en sesiones distintas y se unen solo a efectos narrativos. La regla 100102 solo cubre PowerShell y `HKCU\...\Run`; las reglas 100110 y 100111 del informe son propuestas sin implementar ni probar.
  
-## 👤 Autor
- 
-`[COMPLETAR: nombre]` · [LinkedIn](`[COMPLETAR]`)
- 

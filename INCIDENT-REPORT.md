@@ -118,7 +118,7 @@ El `ruleName` de Sysmon usa **T1060**, identificador antiguo que MITRE fusionó 
 |---|---|---|---|
 | G1 | Run key escrita por PowerShell sin alerta. La regla de serie 92302 solo cubre `reg.exe` | EV-01 | Regla propia **100102** (nivel 6, T1547.001). ✅ Validada en el laboratorio |
 | G2 | Borrado de logs con nivel 5 y sin contexto del proceso | EV-03, EV-04 | Subir la severidad a 12 con una regla hija (Anexo A). 🟡 Propuesta no implementada |
-| G3 | Sin detección del *proceso* que borra los logs | — | Regla sobre Sysmon ID 1 para `wevtutil cl` (Anexo A). 🟡 Propuesta no implementada |
+| G3 | No hay documentada ninguna alerta sobre el proceso que borra los logs: solo saltan 63103 y 63104, basadas en el evento de Windows | — | Regla sobre Sysmon ID 1 para `wevtutil cl` (Anexo A). 🟡 Propuesta no implementada |
 | G4 | Los dos eventos están separados 26 h; ninguna alerta los une | Cronología | Playbook de triage: ante 63103/63104, consultar la persistencia del mismo host en `wazuh-archives-*` de los últimos días |
  
 Para G2 sirve de contraste otra alerta del laboratorio: la regla 92213 (nivel 15) saltaba en cada inicio normal de PowerShell, mientras que el borrado de logs quedaba en nivel 5.
@@ -133,9 +133,10 @@ Para G2 sirve de contraste otra alerta del laboratorio: la regla 92213 (nivel 15
 1. **Aislar el host:** desconectar el adaptador de red de la VM (equivalente a aislamiento por EDR).
 2. **Preservar evidencia antes de tocar nada:** exportar los logs que sobreviven (`wevtutil epl`), conservar los índices de Wazuh (`wazuh-archives-*` incluido) y capturar pantallas en `evidence/`.
 3. **Contener la cuenta:** cerrar sesión y restablecer credenciales de la cuenta `windows`.
+   
 ## 🧹 5. Erradicación
  
-1. Eliminar el valor malicioso de la clave Run (Anexo B).
+1. Eliminar el valor malicioso de la clave Run (Anexo B). ✅ Ejecutado en el laboratorio después de la detección: el valor seguía en el equipo hasta entonces.
 2. Localizar y eliminar el archivo `C:\Path\Test3.exe` si existe, y buscar copias en otras ubicaciones.
 3. Revisar otras ubicaciones de persistencia: `HKLM\...\Run`, `RunOnce`, carpeta Startup y tareas programadas. El Proyecto 1 solo probó `HKCU\...\Run`.
 4. Confirmar con una nueva consulta en Wazuh que el valor ya no aparece.

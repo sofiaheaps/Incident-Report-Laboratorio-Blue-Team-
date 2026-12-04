@@ -11,7 +11,7 @@
 | Severidad | 🔴 **Alta** (justificación en §3.6) |
 | Estado | 🟢 Cerrado (laboratorio) |
 | Metodología | Estructura inspirada en NIST SP 800-61 (ciclo de vida de respuesta a incidentes) |
-| Proyecto relacionado | Proyecto 1: Laboratorio SOC con Wazuh, Sysmon y Atomic Red Team (6 ciclos de detection engineering) |
+| Proyecto relacionado | Proyecto 1: Laboratorio Blue Team: Wazuh + Sysmon + Atomic Red Team (MITRE ATT&CK) [6 ciclos de detection engineering] |
 
 > [!NOTE]
 > **Nota metodológica.** Este informe presenta como un único incidente dos pruebas que en el laboratorio se ejecutaron en sesiones distintas: la persistencia (ciclo 4, el 22/11) y el borrado de logs (ciclo 6, el 23/11). Los hosts, horas, reglas y alertas son los reales del laboratorio. Lo que es narrativa: tratar las dos acciones como obra de un mismo actor y reconstruir el caso partiendo de la alerta de borrado. No hubo un equipo de respuesta real ni un entorno de producción.

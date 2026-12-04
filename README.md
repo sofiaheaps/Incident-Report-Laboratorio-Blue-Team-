@@ -8,7 +8,7 @@
  
 🔎 Informe de respuesta a incidentes y análisis forense sobre un escenario simulado: un actor planta persistencia en una clave `Run` y, 26 horas después, borra los logs de Seguridad y de Sysmon para ocultar su rastro. La investigación se hace con Wazuh y Sysmon.
  
-> ⚠️ **Escenario simulado en laboratorio.** El caso compone dos pruebas del [Proyecto 1: Laboratorio SOC con Wazuh, Sysmon y Atomic Red Team](https://github.com/sofiaheaps/Laboratorio-Blue-Team-Wazuh-Sysmon-Atomic-Red-Team-MITRE-ATT-CK-/tree/main), ejecutadas en sesiones distintas (22 y 23 de noviembre de 2026) y presentadas aquí como un único incidente.
+> ⚠️ **Escenario simulado en laboratorio.** El caso compone dos pruebas del [Proyecto 1: Laboratorio Blue Team: Wazuh + Sysmon + Atomic Red Team (MITRE ATT&CK)](https://github.com/sofiaheaps/Laboratorio-Blue-Team-Wazuh-Sysmon-Atomic-Red-Team-MITRE-ATT-CK-/tree/main), ejecutadas en sesiones distintas (22 y 23 de noviembre de 2026) y presentadas aquí como un único incidente.
  
 ## 📄 Documento principal
  

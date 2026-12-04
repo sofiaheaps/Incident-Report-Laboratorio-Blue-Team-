@@ -92,7 +92,7 @@ Tiempo entre la persistencia y el primer borrado: **26 h 11 min**. Entre los dos
 
 | Táctica | Técnica | Observable |
 |---|---|---|
-| Persistence | T1547.001 Registry Run Keys / Startup Folder | Sysmon ID 13 sobre `...\CurrentVersion\Run`; alerta 100102 etiquetada T1547.001 |
+| Persistence | T1547.001 Registry Run Keys / Startup Folder | Sysmon ID 13 sobre `...\CurrentVersion\Run`|
 | Defense Evasion | T1070.001 Clear Windows Event Logs | `wevtutil cl`; eventos 1102 y 104; alertas 63103 y 63104 (Wazuh las etiqueta T1070) |
 | Execution (soporte) | T1059.001 PowerShell | `Image = powershell.exe` en el evento ID 13 |
 

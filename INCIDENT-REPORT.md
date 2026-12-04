@@ -79,7 +79,7 @@ Orden de los hechos (no el orden de descubrimiento). Horas del dashboard.
 
 | # | Hora | Fuente | Evento | Evidencia |
 |---|---|---|---|---|
-| 1 | 22/11 18:35:28 | Sysmon ID 13 | `powershell.exe` crea el valor Run `[TestPS]` → `C:\Path\[Test.exe]` (`ruleName: T1060,RunKey`) | EV-01 |
+| 1 | 22/11 18:35:28 | Sysmon ID 13 | `powershell.exe` crea el valor Run `TestPS3` → `C:\Path\Test3.exe` (`ruleName: T1060,RunKey`) | EV-01 |
 | 2 | 22/11 18:35:28 | Wazuh | 🔕 **Sin alerta** (solo regla base 92300, nivel 0) | EV-01 |
 | 3 | 23/11 20:47:13 | Windows Security 1102 | Borrado del log de Seguridad (`wevtutil cl Security`) | EV-03 |
 | 4 | 23/11 20:47:13 | Wazuh | 🚨 Alerta 63103, nivel 5 | EV-03 |
@@ -143,7 +143,7 @@ Para G2 sirve de contraste otra alerta del laboratorio: la regla 92213 (nivel 15
  
 1. Reconectar el host tras validar que no quedan artefactos.
 2. Comprobar que el agente de Wazuh y Sysmon vuelven a registrar eventos después del borrado.
-3. **Validación de detección.** Se repitió la escritura de la Run key por PowerShell con un valor nuevo y la regla 100102 se disparó (nivel 6, T1547.001, 22/11 18:57:29). En el laboratorio esta validación se hizo el 22/11, antes del borrado de logs, y aquí se presenta como acción de mejora derivada del análisis.
+3. **Validación de detección.** Se repitió la escritura de la Run key por PowerShell y la regla 100102 se disparó (nivel 6, T1547.001, 22/11 18:57:29). En el laboratorio esta validación se hizo el 22/11, antes del borrado de logs, y aquí se presenta como acción de mejora derivada del análisis.
 4. Recomendado: mantener monitorización reforzada del host durante un periodo tras el incidente. No se aplicó en el laboratorio.
 > 🖼️ Evidencia: <img src="evidence/EV-02_wazuh-alerta-100102.png">
  
